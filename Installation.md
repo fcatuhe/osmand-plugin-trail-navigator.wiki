@@ -1,4 +1,4 @@
-1. Télécharge la dernière version du plugin ici : <https://github.com/fcatuhe/osmand-plugin-trail-navigator/releases>
+1. Télécharge la dernière version du plugin : [Trail_Navigator.osf](/fcatuhe/osmand-plugin-trail-navigator/releases/latest/download/Trail_Navigator.osf)
 
 2. Ouvre le fichier sur ton téléphone, Osmand devrait le reconnaître et te proposer d'installer le plugin.
 
